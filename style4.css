@@ -1,0 +1,17 @@
+.container{
+    padding: 10px;
+    background-color: blue;
+}
+span{
+    color: rgb(218, 10, 10);
+}
+h1{
+    height: 700;
+}
+button{
+    background-color: rgb(24, 234, 69);
+    color: aliceblue;
+    padding: 15px;
+    border: none;
+    border-radius: 2px;
+}

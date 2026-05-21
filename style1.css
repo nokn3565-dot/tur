@@ -1,0 +1,42 @@
+.text{
+    text-decoration: line-through;
+}
+.color{
+    font-weight: 800;
+}
+.center{
+    text-transform: uppercase;
+}
+.bold{
+    font-weight: 600;
+}
+.dec{
+    text-shadow: 2px 2px 2px red;
+}
+.button{
+    display: flex;
+    gap: 200px ;
+}
+.tt{
+    padding: 30px;
+    background-color: aqua;
+    width: 200px;
+    
+}
+.shadow{
+    padding: 30px;
+    background-color: blueviolet;
+    width: 200px;
+}
+.indent{
+    padding: 30px;
+    background-color: blanchedalmond;
+    width: 200px;
+}
+.lspace{
+    text-shadow: 2px 1px 1px hotpink;
+    color: hotpink;
+}
+.wspace{
+    text-shadow: 0px 1px 1px;
+}

@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #ffdd81;
+}
+.container{
+    padding: 50px 20px 30px;
+}
+h1{
+    width: 340px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+.text1{
+    width: 350px;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 12px;
+}
+.btn1{
+    background: #000;
+    color: #cdcaca;
+    border: 2px solid #000;
+}
+.btn2{
+    background: none;
+}
+.text2{
+    margin-top: 15px;
+    font-style: italic;
+}
+.sp2{
+    font-weight: bold;
+}
+.sp1{
+    font-style: italic;
+}

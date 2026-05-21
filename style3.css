@@ -1,0 +1,25 @@
+.container{
+    background-color: rgb(54, 54, 226);
+    height: 240px;
+    padding: 10px;
+}
+
+p{
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+button{
+    background-color: rgb(235, 235, 240);
+    color: #581ad4;
+    margin-bottom: 30px;
+    border: 0;
+    padding: 12px;
+    margin-left: 30px;
+}
+h1{
+    margin-left: 30px;
+}
+span{
+    margin-left: 30px;
+}
