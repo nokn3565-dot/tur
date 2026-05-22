@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.btn button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  background: none;
+}
+.btn1 {
+  border: none;
+  color: #1d253c;
+  font-size: 16px;
+}
+.btn2 {
+  border: 1px solid #000;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1d253c;
+  text-transform: uppercase;
+}
+header li:hover {
+  color: #12bddf;
+  cursor: pointer;
+  border-bottom: 1px solid #12ccf1;
+  transition: all 0.2s ease;
+}
+
+section {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+section h2 {
+  width: 450px;
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 52px;
+  margin: 20px 0;
+}
+section.text1 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #f46752;
+  text-transform: uppercase;
+}
+section.text2 {
+  color: #5a6482;
+  font-size: 19px;
+  line-height: 30px;
+  width: 450px;
+}
+section.block {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+section a {
+  text-decoration: none;
+  color: #126f86;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21px;
+}
+section.block img {
+  padding: 5px 0 0 10px;
+}
+
+
+
+section {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+section h1 {
+  width: 450px;
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 52px;
+  margin: 20px 0;
+}
+section a {
+  text-decoration: none;
+  color: #126f86;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21px;
+}
+header li:hover {
+  color: #12bddf;
+  cursor: pointer;
+  border-bottom: 1px solid #12ccf1;
+  transition: all 0.2s ease;
+}
+section.block {
+  display: flex;
+  align-items: center;
+  margin-top: 148.37px;
+}
+section.block img {
+  padding: 5px 0 0 10px;
+}
+.tex1{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(240, 245, 248);
+}
+.tex button{
+    
+}

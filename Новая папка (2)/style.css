@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 30px;
+}
+.block{
+    border: 1px solid black;
+    color: #ede5e5;
+    
+}
+.block1,
+.block2,
+.block3{
+    border: 1px solid black;
+    font-weight: bold;
+    font-size: 24px;
+}
+.block1{
+    background: #c48080;
+}
+.block2{
+    background: #18d;
+}
+.block3{
+    background: #18d518;;
+}
